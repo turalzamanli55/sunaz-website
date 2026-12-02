@@ -343,12 +343,9 @@ export const dictionary: Dictionary = {
         issueDateValue: "Yanvar 2024",
       },
       items: [
-        { id: "halal", title: "Halal Sertifikatı", description: "Halal quş əti emalı və kəsim standartları." },
-        { id: "aqta", title: "AQTA Reyestr Çıxarışı", description: "Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyi (AQTA) tərəfindən verilmiş rəsmi Qida Təhlükəsizliyi Reyestr Çıxarışı.", issueDateValue: "İyun 2026" },
-        { id: "veterinary", title: "Veterinar Sertifikatı", description: "Quş əti məhsulları üçün veterinariya yoxlaması və sağlamlıq sertifikatı." },
-        { id: "export", title: "İxrac Uyğunluğu", description: "İxrac sənədləri və beynəlxalq ticarət tələbləri." },
-        { id: "quality", title: "Keyfiyyət Təminatı", description: "Keyfiyyət idarəetməsi, ərzaq təhlükəsizliyi və əməliyyat nəzarəti sistemləri." },
-      ],
+        { id: "aqta", title: "AQTA Reyestr Cixarisi", description: "AQTA terefinden verilmis resmi Qida Tehlukesizliyi Reyestr Cixarisi.", issueDateValue: "Iyun 2026" },
+        { id: "iso-22000", title: "ISO 22000:2018 sertifikati", description: "Qus etinin emali ve qablasdirilmasi uzre Qida Tehlukesizliyi Idareetme Sistemi. Sertifikat FSMS-26-0112-SUN; verilib 1 dekabr 2026; etibarlidir 30 noyabr 2027-dek.", issueDateValue: "1 dekabr 2026" }
+],
     },
   },
   contact: {

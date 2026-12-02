@@ -343,12 +343,9 @@ export const dictionary: Dictionary = {
         issueDateValue: "Январь 2024",
       },
       items: [
-        { id: "halal", title: "Халяльная сертификация", description: "Стандарты халяльной переработки и забоя птицы." },
-        { id: "aqta", title: "Выписка из реестра AQTA", description: "Официальная выписка из Реестра безопасности пищевых продуктов, выданная Агентством по безопасности пищевых продуктов Азербайджанской Республики (AQTA).", issueDateValue: "Июнь 2026" },
-        { id: "veterinary", title: "Ветеринарная сертификация", description: "Ветеринарная инспекция и сертификация здоровья продукции из птицы." },
-        { id: "export", title: "Экспортное соответствие", description: "Экспортная документация и требования международной торговли." },
-        { id: "quality", title: "Обеспечение качества", description: "Системы управления качеством, безопасности пищевых продуктов и операционного контроля." },
-      ],
+        { id: "aqta", title: "AQTA Registry Extract", description: "Official Food Safety Registry Extract issued by AQTA.", issueDateValue: "June 2026" },
+        { id: "iso-22000", title: "ISO 22000:2018", description: "Food Safety Management System for poultry processing and packaging. Certificate FSMS-26-0112-SUN; issued 1 December 2026; valid through 30 November 2027.", issueDateValue: "1 December 2026" }
+],
     },
   },
   contact: {

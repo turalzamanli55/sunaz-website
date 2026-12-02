@@ -343,12 +343,9 @@ export const dictionary: Dictionary = {
         issueDateValue: "Ocak 2024",
       },
       items: [
-        { id: "halal", title: "Helal Sertifikası", description: "Helal kümes hayvanı işleme ve kesim standartları." },
-        { id: "aqta", title: "AQTA Sicil Çıkarışı", description: "Azerbaycan Cumhuriyeti Gıda Güvenliği Ajansı (AQTA) tarafından verilen resmi Gıda Güvenliği Sicil Çıkarışı.", issueDateValue: "Haziran 2026" },
-        { id: "veterinary", title: "Veteriner Sertifikası", description: "Kümes hayvanı ürünleri için veteriner muayenesi ve sağlık sertifikası." },
-        { id: "export", title: "İhracat Uygunluğu", description: "İhracat belgeleri ve uluslararası ticaret gereksinimleri." },
-        { id: "quality", title: "Kalite Güvencesi", description: "Kalite yönetimi, gıda güvenliği ve operasyonel kontrol sistemleri." },
-      ],
+        { id: "aqta", title: "AQTA Sicil Cikarisi", description: "AQTA tarafindan verilen resmi Gida Guvenligi Sicil Cikarisi.", issueDateValue: "Haziran 2026" },
+        { id: "iso-22000", title: "ISO 22000:2018 sertifikasi", description: "Food Safety Management System for poultry processing and packaging. Sertifika FSMS-26-0112-SUN; issued 1 December 2026; valid through 30 November 2027.", issueDateValue: "1 Aralik 2026" }
+],
     },
   },
   contact: {

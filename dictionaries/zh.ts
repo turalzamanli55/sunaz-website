@@ -335,12 +335,9 @@ export const dictionary: Dictionary = {
         issueDateValue: "2024年1月",
       },
       items: [
-        { id: "halal", title: "清真认证", description: "清真禽肉加工与屠宰标准。" },
-        { id: "aqta", title: "AQTA登记摘录", description: "由阿塞拜疆共和国食品安全局（AQTA）签发的官方食品安全登记摘录。", issueDateValue: "2026年6月" },
-        { id: "veterinary", title: "兽医认证", description: "禽肉产品的兽医检验及健康认证。" },
-        { id: "export", title: "出口合规", description: "出口文件及国际贸易要求。" },
-        { id: "quality", title: "质量保证", description: "质量管理、食品安全及运营控制系统。" },
-      ],
+        { id: "aqta", title: "AQTA Registry Extract", description: "Official food safety registry extract issued by AQTA.", issueDateValue: "June 2026" },
+        { id: "iso-22000", title: "ISO 22000:2018", description: "Food Safety Management System for poultry processing and packaging. Certificate FSMS-26-0112-SUN; issued 1 December 2026; valid through 30 November 2027.", issueDateValue: "1 December 2026" }
+],
     },
   },
   contact: {

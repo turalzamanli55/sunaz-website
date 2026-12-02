@@ -5,10 +5,6 @@ export const HERO_IMAGES = [
   "/placeholders/hero/hero-4.jpg",
 ] as const;
 
-/**
- * Hero media — replace files in public/placeholders/hero/ only.
- * Keep these path constants; no component changes needed when swapping assets.
- */
 export const HERO_VIDEO = "/placeholders/hero/hero-video.mp4";
 
 export const FACILITY_IMAGES = {
@@ -24,16 +20,11 @@ export const FACILITY_IMAGES = {
   ],
 } as const;
 
-/**
- * Maps product slugs → real photography in public/placeholders/products/.
- * Replace files in that folder only; keep filenames stable so no code changes are needed.
- * Unmapped slugs fall back to a generic product image.
- */
 const PRODUCT_IMAGE_FILES: Record<string, string> = {
-  "whole-chicken": "soyudulmus-toyuq.PNG",
-  "premium-whole-chicken": "dondurulmus-toyuq.PNG",
-  "slow-growing-chicken": "gecbisen-soyudulmus.PNG",
-  "slow-cooking-frozen-chicken": "gecbisen-dondurulmus.PNG",
+  "whole-chicken": "sunaz-chilled-package.jpg",
+  "premium-whole-chicken": "sunaz-frozen-package.jpg",
+  "slow-growing-chicken": "sunaz-chilled-package.jpg",
+  "slow-cooking-frozen-chicken": "sunaz-frozen-package.jpg",
   "fast-cooking-chicken": "toyuq-sorbaliq.PNG",
   "chicken-fillet": "toyuq-filesi.PNG",
   drumsticks: "toyuq-buddibi.PNG",
@@ -46,7 +37,7 @@ const PRODUCT_IMAGE_FILES: Record<string, string> = {
   heart: "toyuq-urekleri.PNG",
 };
 
-const PRODUCT_IMAGE_FALLBACK = "soyudulmus-toyuq.PNG";
+const PRODUCT_IMAGE_FALLBACK = "sunaz-chilled-package.jpg";
 
 export function getProductImage(slug: string): string {
   const file = PRODUCT_IMAGE_FILES[slug] ?? PRODUCT_IMAGE_FALLBACK;
