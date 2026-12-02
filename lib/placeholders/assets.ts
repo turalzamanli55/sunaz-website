@@ -21,10 +21,10 @@ export const FACILITY_IMAGES = {
 } as const;
 
 const PRODUCT_IMAGE_FILES: Record<string, string> = {
-  "whole-chicken": "sunaz-chilled-package.jpg",
-  "premium-whole-chicken": "sunaz-frozen-package.jpg",
-  "slow-growing-chicken": "sunaz-chilled-package.jpg",
-  "slow-cooking-frozen-chicken": "sunaz-frozen-package.jpg",
+  "whole-chicken": "sunaz-chilled-product.jpg",
+  "premium-whole-chicken": "sunaz-frozen-product.jpg",
+  "slow-growing-chicken": "sunaz-chilled-product.jpg",
+  "slow-cooking-frozen-chicken": "sunaz-frozen-product.jpg",
   "fast-cooking-chicken": "toyuq-sorbaliq.PNG",
   "chicken-fillet": "toyuq-filesi.PNG",
   drumsticks: "toyuq-buddibi.PNG",
@@ -37,7 +37,7 @@ const PRODUCT_IMAGE_FILES: Record<string, string> = {
   heart: "toyuq-urekleri.PNG",
 };
 
-const PRODUCT_IMAGE_FALLBACK = "sunaz-chilled-package.jpg";
+const PRODUCT_IMAGE_FALLBACK = "sunaz-chilled-product.jpg";
 
 export function getProductImage(slug: string): string {
   const file = PRODUCT_IMAGE_FILES[slug] ?? PRODUCT_IMAGE_FALLBACK;

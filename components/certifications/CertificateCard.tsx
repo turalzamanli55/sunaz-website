@@ -38,6 +38,7 @@ export default function CertificateCard({
           fill
           className="object-cover transition-transform duration-500 group-hover:scale-105"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          unoptimized
         />
         <div className="absolute inset-0 bg-sunaz-green/0 transition-colors group-hover:bg-sunaz-green/10" />
         <span className="absolute bottom-3 right-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-sunaz-green opacity-0 shadow transition-opacity group-hover:opacity-100">

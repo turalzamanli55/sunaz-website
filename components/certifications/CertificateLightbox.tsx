@@ -120,6 +120,7 @@ export default function CertificateLightbox({
               height={1100}
               className="max-h-[70vh] w-auto rounded-lg object-contain"
               priority
+              unoptimized
             />
           </div>
         </div>
