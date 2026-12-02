@@ -343,9 +343,9 @@ export const dictionary: Dictionary = {
         issueDateValue: "Yanvar 2024",
       },
       items: [
-        { id: "aqta", title: "AQTA Reyestr Cixarisi", description: "AQTA terefinden verilmis resmi Qida Tehlukesizliyi Reyestr Cixarisi.", issueDateValue: "Iyun 2026" },
-        { id: "iso-22000", title: "ISO 22000:2018 sertifikati", description: "Qus etinin emali ve qablasdirilmasi uzre Qida Tehlukesizliyi Idareetme Sistemi. Sertifikat FSMS-26-0112-SUN; verilib 1 dekabr 2026; etibarlidir 30 noyabr 2027-dek.", issueDateValue: "1 dekabr 2026" }
-],
+        { id: "aqta", title: "AQTA Reyestr Çıxarışı", description: "AQTA tərəfindən verilmiş rəsmi Qida Təhlükəsizliyi Reyestr Çıxarışı.", issueDateValue: "İyun 2026" },
+        { id: "iso-22000", title: "ISO 22000:2018 sertifikatı", description: "Quş ətinin emalı və qablaşdırılması üzrə Qida Təhlükəsizliyi İdarəetmə Sistemi. Sertifikat FSMS-26-0112-SUN; 1 dekabr 2026-cı ildə verilib; 30 noyabr 2027-ci ilədək etibarlıdır.", issueDateValue: "1 dekabr 2026" },
+      ],
     },
   },
   contact: {

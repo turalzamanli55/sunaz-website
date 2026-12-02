@@ -343,9 +343,9 @@ export const dictionary: Dictionary = {
         issueDateValue: "Ocak 2024",
       },
       items: [
-        { id: "aqta", title: "AQTA Sicil Cikarisi", description: "AQTA tarafindan verilen resmi Gida Guvenligi Sicil Cikarisi.", issueDateValue: "Haziran 2026" },
-        { id: "iso-22000", title: "ISO 22000:2018 sertifikasi", description: "Food Safety Management System for poultry processing and packaging. Sertifika FSMS-26-0112-SUN; issued 1 December 2026; valid through 30 November 2027.", issueDateValue: "1 Aralik 2026" }
-],
+        { id: "aqta", title: "AQTA Gıda Güvenliği Sicil Kaydı", description: "AQTA tarafından verilen resmî gıda güvenliği sicil kaydı.", issueDateValue: "Haziran 2026" },
+        { id: "iso-22000", title: "ISO 22000:2018 sertifikası", description: "Kanatlı eti işleme ve ambalajlama için Gıda Güvenliği Yönetim Sistemi. Sertifika FSMS-26-0112-SUN; 1 Aralık 2026 tarihinde verilmiştir ve 30 Kasım 2027 tarihine kadar geçerlidir.", issueDateValue: "1 Aralık 2026" },
+      ],
     },
   },
   contact: {

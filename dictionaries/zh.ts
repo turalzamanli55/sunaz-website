@@ -335,9 +335,9 @@ export const dictionary: Dictionary = {
         issueDateValue: "2024年1月",
       },
       items: [
-        { id: "aqta", title: "AQTA Registry Extract", description: "Official food safety registry extract issued by AQTA.", issueDateValue: "June 2026" },
-        { id: "iso-22000", title: "ISO 22000:2018", description: "Food Safety Management System for poultry processing and packaging. Certificate FSMS-26-0112-SUN; issued 1 December 2026; valid through 30 November 2027.", issueDateValue: "1 December 2026" }
-],
+        { id: "aqta", title: "AQTA食品安全登记摘录", description: "由阿塞拜疆食品安全局（AQTA）签发的官方食品安全登记摘录。", issueDateValue: "2026年6月" },
+        { id: "iso-22000", title: "ISO 22000:2018", description: "适用于禽肉加工和包装的食品安全管理体系。证书编号 FSMS-26-0112-SUN；签发日期：2026年12月1日；有效期至2027年11月30日。", issueDateValue: "2026年12月1日" },
+      ],
     },
   },
   contact: {

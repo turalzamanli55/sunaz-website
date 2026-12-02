@@ -343,9 +343,9 @@ export const dictionary: Dictionary = {
         issueDateValue: "Январь 2024",
       },
       items: [
-        { id: "aqta", title: "AQTA Registry Extract", description: "Official Food Safety Registry Extract issued by AQTA.", issueDateValue: "June 2026" },
-        { id: "iso-22000", title: "ISO 22000:2018", description: "Food Safety Management System for poultry processing and packaging. Certificate FSMS-26-0112-SUN; issued 1 December 2026; valid through 30 November 2027.", issueDateValue: "1 December 2026" }
-],
+        { id: "aqta", title: "Выписка из реестра AQTA", description: "Официальная выписка из реестра безопасности пищевых продуктов, выданная AQTA.", issueDateValue: "Июнь 2026" },
+        { id: "iso-22000", title: "ISO 22000:2018", description: "Система управления безопасностью пищевых продуктов для переработки и упаковки мяса птицы. Сертификат FSMS-26-0112-SUN; выдан 1 декабря 2026 года; действителен до 30 ноября 2027 года.", issueDateValue: "1 декабря 2026 года" },
+      ],
     },
   },
   contact: {
