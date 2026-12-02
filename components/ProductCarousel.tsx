@@ -121,6 +121,7 @@ export default function ProductCarousel({ products, locale, learnMore }: Product
                       fill
                       sizes="(max-width: 768px) 85vw, (max-width: 1024px) 33vw, 25vw"
                       className="object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+                      unoptimized
                       loading="lazy"
                     />
                     {product.exportGrade && (

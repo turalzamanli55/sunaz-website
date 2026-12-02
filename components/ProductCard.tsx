@@ -51,6 +51,7 @@ export default function ProductCard({ product, locale, moreDetails, viewAll }: P
               alt={product.name}
               fill
               sizes="(max-width: 640px) 100vw, 50vw"
+              unoptimized
               className="object-cover"
             />
             {product.exportGrade && (
@@ -108,6 +109,7 @@ export default function ProductCard({ product, locale, moreDetails, viewAll }: P
           alt={product.name}
           fill
           sizes="(max-width: 640px) 50vw, (max-width: 1280px) 33vw, 25vw"
+          unoptimized
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
         {product.exportGrade && (
