@@ -27,7 +27,6 @@ const PRODUCT_IMAGE_FILES: Record<string, string> = {
 
 const PRODUCT_IMAGE_FALLBACK = "sunaz-chilled-product.PNG";
 
-const PRODUCT_IMAGE_FALLBACK = "sunaz-chilled-product.jpg";
 
 export function getProductImage(slug: string): string {
   const file = PRODUCT_IMAGE_FILES[slug] ?? PRODUCT_IMAGE_FALLBACK;
