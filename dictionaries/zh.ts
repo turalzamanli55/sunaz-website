@@ -153,10 +153,7 @@ export const dictionary: Dictionary = {
     description:
       "SUNAZ 是阿塞拜疆专注于出口导向型禽肉产品的先驱企业之一。我们的出口部门负责产品分类、单证办理、冷链物流及国际合作伙伴合规管理。",
     productsTitle: "主要出口产品",
-    products: ["鸡爪", "鸡掌", "鸡翅", "鸡翅尖"],
-    "新鲜冷却鸡肉",
-    "冷冻鸡肉",
-    ],
+    products: ["新鲜冷却鸡肉", "冷冻鸡肉"],
     cta: "提交出口询盘",
   },
   quality: {
