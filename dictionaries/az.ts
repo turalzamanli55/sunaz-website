@@ -157,18 +157,6 @@ export const dictionary: Dictionary = {
     items: [
       { slug: "whole-chicken", name: "Təzə soyudulmuş toyuq əti", description: "Daxili topdan və pərakəndə bazarlar üçün təzə soyudulmuş toyuq əti." },
       { slug: "premium-whole-chicken", name: "Dondurulmuş toyuq əti", description: "Üstün ət keyfiyyəti və təqdimatı olan dondurulmuş toyuq əti." },
-      { slug: "slow-growing-chicken", name: "Geç bişən soyudulmuş toyuq əti", description: "Gücləndirilmiş dad və premium tekstura ilə geç bişən soyudulmuş toyuq əti." },
-      { slug: "slow-cooking-frozen-chicken", name: "Geç bişən dondurulmuş toyuq əti", description: "Gücləndirilmiş dad və premium tekstura ilə geç bişən dondurulmuş toyuq əti." },
-      { slug: "fast-cooking-chicken", name: "Qarışıq şorbalıq", description: "Şorba və digər yeməklər üçün qarışıq toyuq şorbalığı." },
-      { slug: "chicken-fillet", name: "Toyuq sinəsi (file)", description: "İctimai iaşə və pərakəndə satış üçün sabit ölçülü toyuq sinəsi (file)." },
-      { slug: "drumsticks", name: "Toyuq bud dibi", description: "Topdan satış və beynəlxalq bazarlar üçün vahid ölçülü toyuq bud dibi." },
-      { slug: "thighs", name: "Toyuq budu", description: "Dəqiq kəsim və ixrac üçün hazır qablaşdırma ilə şirəli toyuq budu." },
-      { slug: "wings", name: "Toyuq qanadları", description: "Beynəlxalq ərzaq təhlükəsizliyi standartlarına uyğun emal edilmiş toyuq qanadları." },
-      { slug: "mid-joint-wings", name: "Toyuq qanad ucları", description: "Qlobal paylama tərəfdaşları üçün ixrac səviyyəli toyuq qanad ucları.", exportGrade: true },
-      { slug: "chicken-feet", name: "Toyuq Ayaqları", description: "Asiya və qlobal ixrac bazarları üçün emal edilmiş premium toyuq ayaqları.", exportGrade: true },
-      { slug: "chicken-paws", name: "Toyuq pətənəkləri", description: "İxraca uyğun emal və qablaşdırma ilə A dərəcəli toyuq pətənəkləri.", exportGrade: true },
-      { slug: "liver", name: "Toyuq çiyəri", description: "Daxili və ixtisaslaşdırılmış ixrac kanalları üçün təzə toyuq çiyəri." },
-      { slug: "heart", name: "Toyuq ürəkləri", description: "Topdan satış üçün diqqətlə emal edilmiş toyuq ürəkləri." },
     ],
   },
   export: {

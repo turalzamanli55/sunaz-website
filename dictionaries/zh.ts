@@ -156,18 +156,6 @@ export const dictionary: Dictionary = {
     items: [
       { slug: "whole-chicken", name: "新鲜冷却鸡肉", description: "面向国内批发和零售分销的新鲜冷却鸡肉。" },
       { slug: "premium-whole-chicken", name: "冷冻鸡肉", description: "肉质优良、外观精美的冷冻鸡肉。" },
-      { slug: "slow-growing-chicken", name: "慢煮冷却鸡肉", description: "风味浓郁、质地优良的慢煮冷却鸡肉。" },
-      { slug: "slow-cooking-frozen-chicken", name: "慢煮冷冻鸡肉", description: "风味浓郁、质地优良的慢煮冷冻鸡肉。" },
-      { slug: "fast-cooking-chicken", name: "混合汤料", description: "适用于汤品及其他烹饪用途的混合鸡肉汤料。" },
-      { slug: "chicken-fillet", name: "鸡胸肉（菲力）", description: "规格统一的鸡胸肉（菲力），适用于餐饮和零售。" },
-      { slug: "drumsticks", name: "鸡小腿", description: "规格统一的鸡小腿，面向批发及国际市场。" },
-      { slug: "thighs", name: "鸡大腿", description: "精准修割、出口级包装的多汁鸡大腿。" },
-      { slug: "wings", name: "鸡翅", description: "符合国际食品安全标准的鸡翅产品。" },
-      { slug: "mid-joint-wings", name: "鸡翅尖", description: "面向全球分销伙伴的出口级鸡翅尖。", exportGrade: true },
-      { slug: "chicken-feet", name: "鸡爪", description: "面向亚洲及全球出口市场的优质鸡爪。", exportGrade: true },
-      { slug: "chicken-paws", name: "鸡掌", description: "A级鸡掌，符合出口加工及包装标准。", exportGrade: true },
-      { slug: "liver", name: "鸡肝", description: "新鲜鸡肝，供应国内及专业出口渠道。" },
-      { slug: "heart", name: "鸡心", description: "精细加工的鸡心，面向批发分销。" },
     ],
   },
   export: {

@@ -157,18 +157,6 @@ export const dictionary: Dictionary = {
     items: [
       { slug: "whole-chicken", name: "Taze soğutulmuş tavuk eti", description: "Yerel toptan ve perakende dağıtım için taze soğutulmuş tavuk eti." },
       { slug: "premium-whole-chicken", name: "Dondurulmuş tavuk eti", description: "Üstün et kalitesi ve sunum ile dondurulmuş tavuk eti." },
-      { slug: "slow-growing-chicken", name: "Geç pişen soğutulmuş tavuk eti", description: "Gelişmiş lezzet ve premium doku ile geç pişen soğutulmuş tavuk eti." },
-      { slug: "slow-cooking-frozen-chicken", name: "Geç pişen dondurulmuş tavuk eti", description: "Gelişmiş lezzet ve premium doku ile geç pişen dondurulmuş tavuk eti." },
-      { slug: "fast-cooking-chicken", name: "Karışık çorbalık", description: "Çorba ve diğer yemekler için karışık tavuk çorbalığı." },
-      { slug: "chicken-fillet", name: "Tavuk göğsü (file)", description: "Gıda hizmeti ve perakende için tutarlı boyutlu tavuk göğsü (file)." },
-      { slug: "drumsticks", name: "Tavuk bud dibi", description: "Toptan ve uluslararası pazarlar için tekdüze tavuk bud dibi." },
-      { slug: "thighs", name: "Tavuk but", description: "Hassas kesim ve ihracata hazır paketleme ile sulu tavuk but." },
-      { slug: "wings", name: "Tavuk kanatları", description: "Uluslararası gıda güvenliği standartlarına göre işlenmiş tavuk kanatları." },
-      { slug: "mid-joint-wings", name: "Tavuk kanat uçları", description: "Küresel dağıtım ortakları için ihracat kalitesinde tavuk kanat uçları.", exportGrade: true },
-      { slug: "chicken-feet", name: "Tavuk Ayakları", description: "Asya ve küresel ihracat pazarları için işlenmiş premium tavuk ayakları.", exportGrade: true },
-      { slug: "chicken-paws", name: "Tavuk petenekleri", description: "İhracata uygun işleme ve paketleme ile A sınıfı tavuk petenekleri.", exportGrade: true },
-      { slug: "liver", name: "Tavuk ciğeri", description: "Yerel ve özel ihracat kanalları için taze tavuk ciğeri." },
-      { slug: "heart", name: "Tavuk yürekleri", description: "Toptan dağıtım için özenle işlenmiş tavuk yürekleri." },
     ],
   },
   export: {

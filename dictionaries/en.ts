@@ -157,18 +157,6 @@ export const dictionary: Dictionary = {
     items: [
       { slug: "whole-chicken", name: "Fresh chilled chicken meat", description: "Fresh chilled chicken meat for domestic wholesale and retail distribution." },
       { slug: "premium-whole-chicken", name: "Frozen chicken meat", description: "Frozen chicken meat with superior meat quality and presentation." },
-      { slug: "slow-growing-chicken", name: "Slow-cooking chilled chicken meat", description: "Slow-cooking chilled chicken meat with enhanced flavor and premium texture." },
-      { slug: "slow-cooking-frozen-chicken", name: "Slow-cooking frozen chicken meat", description: "Slow-cooking frozen chicken meat with enhanced flavor and premium texture." },
-      { slug: "fast-cooking-chicken", name: "Mixed soup cuts", description: "Mixed chicken soup cuts for broths and culinary applications." },
-      { slug: "chicken-fillet", name: "Chicken breast (fillet)", description: "Chicken breast fillet with consistent sizing for food service and retail." },
-      { slug: "drumsticks", name: "Chicken drumstick", description: "Uniform chicken drumsticks prepared for wholesale and international markets." },
-      { slug: "thighs", name: "Chicken thigh", description: "Juicy chicken thighs with precise trimming and export-ready packaging." },
-      { slug: "wings", name: "Chicken wings", description: "Chicken wings processed to international food safety standards." },
-      { slug: "mid-joint-wings", name: "Chicken wing tips", description: "Export-grade chicken wing tips for global distribution partners.", exportGrade: true },
-      { slug: "chicken-feet", name: "Chicken Feet", description: "Premium chicken feet processed for Asian and global export markets.", exportGrade: true },
-      { slug: "chicken-paws", name: "Chicken paws", description: "Grade-A chicken paws with export-compliant processing and packaging.", exportGrade: true },
-      { slug: "liver", name: "Chicken liver", description: "Fresh chicken liver for domestic and specialty export channels." },
-      { slug: "heart", name: "Chicken hearts", description: "Carefully processed chicken hearts for wholesale distribution." },
     ],
   },
   export: {

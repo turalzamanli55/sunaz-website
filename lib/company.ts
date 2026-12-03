@@ -33,43 +33,12 @@ export const COMPANY = {
 
 export const PRODUCT_SLUGS = [
   "whole-chicken",
-  "premium-whole-chicken",
-  "slow-growing-chicken",
-  "slow-cooking-frozen-chicken",
-  "fast-cooking-chicken",
-  "chicken-fillet",
-  "drumsticks",
-  "thighs",
-  "wings",
-  "mid-joint-wings",
-  "chicken-feet",
-  "chicken-paws",
-  "liver",
-  "heart",
-] as const;
+  "premium-whole-chicken",];
 
-export type ProductSlug = (typeof PRODUCT_SLUGS)[number];
-
-export const FEATURED_PRODUCT_SLUGS: ProductSlug[] = [
+export const FEATURED_PRODUCT_SLUGS: ProductSlug[
   "whole-chicken",
-  "premium-whole-chicken",
-  "slow-growing-chicken",
-  "slow-cooking-frozen-chicken",
-  "fast-cooking-chicken",
-  "chicken-fillet",
-  "drumsticks",
-  "thighs",
-  "wings",
-  "mid-joint-wings",
-  "chicken-feet",
-  "chicken-paws",
-  "liver",
-  "heart",
-];
+  "premium-whole-chicken",];
 
-export const EXPORT_PRODUCT_SLUGS: ProductSlug[] = [
-  "chicken-feet",
-  "chicken-paws",
-  "mid-joint-wings",
-  "wings",
-];
+export const EXPORT_PRODUCT_SLUGS: ProductSlug[
+  "whole-chicken",
+  "premium-whole-chicken",];
