@@ -75,18 +75,6 @@ export const dictionary: Dictionary = {
     productList: [
       "Fresh chilled chicken meat",
       "Frozen chicken meat",
-      "Slow-cooking chilled chicken meat",
-      "Slow-cooking frozen chicken meat",
-      "Mixed soup cuts",
-      "Chicken breast (fillet)",
-      "Chicken drumstick",
-      "Chicken thigh",
-      "Chicken wings",
-      "Chicken wing tips",
-      "Chicken Feet",
-      "Chicken paws",
-      "Chicken liver",
-      "Chicken hearts",
     ],
     page: {
       meta: {
@@ -167,10 +155,8 @@ export const dictionary: Dictionary = {
       "SUNAZ is among the pioneering companies in Azerbaijan specializing in export-oriented poultry products. Our export division manages product classification, documentation, cold-chain logistics and compliance for international partners.",
     productsTitle: "Key Export Products",
     products: [
-      "Chicken Feet",
-      "Chicken paws",
-      "Chicken wings",
-      "Chicken wing tips",
+      "Fresh chilled chicken meat",
+      "Frozen chicken meat",
     ],
     indicators: [
       { title: "Export Documentation", description: "Veterinary certificates, halal compliance and customs-ready export paperwork." },

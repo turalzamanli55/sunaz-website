@@ -75,18 +75,6 @@ export const dictionary: Dictionary = {
     productList: [
       "Taze soğutulmuş tavuk eti",
       "Dondurulmuş tavuk eti",
-      "Geç pişen soğutulmuş tavuk eti",
-      "Geç pişen dondurulmuş tavuk eti",
-      "Karışık çorbalık",
-      "Tavuk göğsü (file)",
-      "Tavuk bud dibi",
-      "Tavuk but",
-      "Tavuk kanatları",
-      "Tavuk kanat uçları",
-      "Tavuk Ayakları",
-      "Tavuk petenekleri",
-      "Tavuk ciğeri",
-      "Tavuk yürekleri",
     ],
     page: {
       meta: {
@@ -167,10 +155,8 @@ export const dictionary: Dictionary = {
       "SUNAZ, Azerbaycan'da ihracat odaklı kümes hayvanı ürünlerinde uzmanlaşan öncü şirketlerden biridir. İhracat bölümümüz ürün sınıflandırması, belgelendirme, soğuk zincir lojistiği ve uluslararası ortaklar için uygunluğu yönetmektedir.",
     productsTitle: "Temel İhracat Ürünleri",
     products: [
-      "Tavuk Ayakları",
-      "Tavuk petenekleri",
-      "Tavuk kanatları",
-      "Tavuk kanat uçları",
+      "Taze soğutulmuş tavuk eti",
+      "Dondurulmuş tavuk eti",
     ],
     indicators: [
       { title: "İhracat Belgeleri", description: "Veteriner sertifikaları, helal uygunluk ve gümrüğe hazır ihracat evrakları." },

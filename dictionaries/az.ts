@@ -75,18 +75,6 @@ export const dictionary: Dictionary = {
     productList: [
       "Təzə soyudulmuş toyuq əti",
       "Dondurulmuş toyuq əti",
-      "Geç bişən soyudulmuş toyuq əti",
-      "Geç bişən dondurulmuş toyuq əti",
-      "Qarışıq şorbalıq",
-      "Toyuq sinəsi (file)",
-      "Toyuq bud dibi",
-      "Toyuq budu",
-      "Toyuq qanadları",
-      "Toyuq qanad ucları",
-      "Toyuq Ayaqları",
-      "Toyuq pətənəkləri",
-      "Toyuq çiyəri",
-      "Toyuq ürəkləri",
     ],
     page: {
       meta: {
@@ -167,10 +155,8 @@ export const dictionary: Dictionary = {
       "SUNAZ Azərbaycanda ixrac yönümlü quş əti məhsulları üzrə ixtisaslaşan öncü şirkətlərdən biridir. İxrac bölməmiz məhsul təsnifatı, sənədləşdirmə, soyuducu zəncir logistikası və beynəlxalq tərəfdaşlar üçün uyğunluğu idarə edir.",
     productsTitle: "Əsas İxrac Məhsulları",
     products: [
-      "Toyuq Ayaqları",
-      "Toyuq pətənəkləri",
-      "Toyuq qanadları",
-      "Toyuq qanad ucları",
+      "Təzə soyudulmuş toyuq əti",
+      "Dondurulmuş toyuq əti",
     ],
     indicators: [
       { title: "İxrac Sənədləri", description: "Veterinar sertifikatları, halal uyğunluğu və gömrük üçün hazır ixrac sənədləri." },
