@@ -228,6 +228,13 @@ export const dictionary: Dictionary = {
       { id: "atlasfood", name: "Atlas Food", description: "Beynəlxalq ərzaq ticarəti və distribusiya tərəfdaşı." },
       { id: "sulavco", name: "Sulavco", description: "Beynəlxalq quş əti və ərzaq sektoru tərəfdaşı." },
     ],
+    localEyebrow: "Yerli Tərəfdaşlar",
+    localTitle: "Yerli Bazarda Etibarlı Tərəfdaşlarımız",
+    localSubtitle: "Topdan satış və pərakəndə şəbəkələrimiz SUNAZ məhsullarını Azərbaycanın müxtəlif bölgələrində alıcılara çatdırır.",
+    localItems: [
+      { id: "veyseloglu", name: "Veyseloglu Group of Companies", description: "SUNAZ məhsullarını ölkə üzrə topdan satışla alıcılara çatdıran distribusiya tərəfdaşımız." },
+      { id: "tamstore", name: "TAMSTORE", description: "TAMSTORE mağazalarında SUNAZ məhsulları satılır. SUNAZ şəbəkə üçün özəl markalı (private label) məhsullar da istehsal edir; TAMSTORE Azərbaycanın bir çox bölgəsində fəaliyyət göstərir." },
+    ],
   },
   facilityGallery: {
     eyebrow: "Obyekt Qalereyası",

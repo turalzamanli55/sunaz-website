@@ -224,6 +224,13 @@ export const dictionary: Dictionary = {
       { id: "atlasfood", name: "Atlas Food", description: "国际食品贸易与分销合作伙伴。" },
       { id: "sulavco", name: "Sulavco", description: "国际禽肉及食品行业合作伙伴。" },
     ],
+    localEyebrow: "阿塞拜疆本地合作伙伴",
+    localTitle: "遍布阿塞拜疆的可靠合作伙伴",
+    localSubtitle: "我们的批发与零售合作伙伴将 SUNAZ 产品带给阿塞拜疆多个地区的消费者。",
+    localItems: [
+      { id: "veyseloglu", name: "Veyseloglu Group of Companies", description: "SUNAZ 的全国批发分销合作伙伴，将我们的产品供应给阿塞拜疆各地的客户。" },
+      { id: "tamstore", name: "TAMSTORE", description: "TAMSTORE 在全国多个地区的门店销售 SUNAZ 产品。SUNAZ 也为 TAMSTORE 连锁网络生产自有品牌产品。" },
+    ],
   },
   facilityGallery: {
     eyebrow: "设施画廊",

@@ -119,7 +119,11 @@ export interface Dictionary {
     subtitle: string;
     visitWebsite: string;
     viewGallery: string;
+    localEyebrow: string;
+    localTitle: string;
+    localSubtitle: string;
     items: Array<{ id: string; name: string; description: string }>;
+    localItems: Array<{ id: string; name: string; description: string }>;
   };
   facilityGallery: {
     eyebrow: string;

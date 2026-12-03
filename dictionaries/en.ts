@@ -236,6 +236,13 @@ export const dictionary: Dictionary = {
         description: "International poultry and food sector partner.",
       },
     ],
+    localEyebrow: "Local Partnerships",
+    localTitle: "Trusted Partners Across Azerbaijan",
+    localSubtitle: "Our wholesale and retail partners bring SUNAZ products to customers in many regions across Azerbaijan.",
+    localItems: [
+      { id: "veyseloglu", name: "Veyseloglu Group of Companies", description: "SUNAZ’s nationwide wholesale distribution partner, bringing our products to customers throughout Azerbaijan." },
+      { id: "tamstore", name: "TAMSTORE", description: "SUNAZ products are sold in TAMSTORE stores across many regions. SUNAZ also manufactures private-label products for the TAMSTORE network." },
+    ],
   },
   facilityGallery: {
     eyebrow: "Facility Gallery",
