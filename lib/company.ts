@@ -33,12 +33,17 @@ export const COMPANY = {
 
 export const PRODUCT_SLUGS = [
   "whole-chicken",
-  "premium-whole-chicken",];
+  "premium-whole-chicken",
+] as const;
 
-export const FEATURED_PRODUCT_SLUGS: ProductSlug[
-  "whole-chicken",
-  "premium-whole-chicken",];
+export type ProductSlug = (typeof PRODUCT_SLUGS)[number];
 
-export const EXPORT_PRODUCT_SLUGS: ProductSlug[
+export const FEATURED_PRODUCT_SLUGS: ProductSlug[] = [
   "whole-chicken",
-  "premium-whole-chicken",];
+  "premium-whole-chicken",
+];
+
+export const EXPORT_PRODUCT_SLUGS: ProductSlug[] = [
+  "whole-chicken",
+  "premium-whole-chicken",
+];
